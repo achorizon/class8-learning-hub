@@ -104,12 +104,12 @@ const notices = {
 
       <strong>Period-wise Teachers:</strong><br>
       1st Period — Nirajan Sir - Computer<br>
-      2nd Period — Santosh Sir - Nepali<br>
+      2nd Period — Pratibha Mam - Social<br>
       3rd Period — Samid Sir - Science<br>
-      4th Period — Pratibha Mam - Social<br>
+      4th Period — Bijay Sir - Maths<br>
       5th Period — Nirajan Sir - Health<br>
       6th Period — Nagendra Sir - English<br>
-      7th Period — Bijay Sir - Maths<br><br>
+      7th Period — Santosh Sir - Nepali<br><br>
 
       <strong>Total Students of Class 8:</strong> 27
       `
@@ -141,12 +141,12 @@ const notices = {
 
       <strong>पिरियड अनुसार शिक्षक:</strong><br>
       १औँ पिरियड — Nirajan Sir - Computer<br>
-      २औँ पिरियड — Santosh Sir - Nepali<br>
+      २औँ पिरियड — Pratibha Mam - Social<br>
       ३औँ पिरियड — Samid Sir - Science<br>
-      ४औँ पिरियड — Pratibha Mam - Social<br>
+      ४औँ पिरियड — Bijay Sir - Maths<br>
       ५औँ पिरियड — Nirajan Sir - Health<br>
       ६औँ पिरियड — Nagendra Sir - English<br>
-      ७औँ पिरियड — Bijay Sir - Maths<br><br>
+      ७औँ पिरियड — Santosh Sir - Nepali<br><br>
 
       <strong>कक्षा ८ का जम्मा विद्यार्थी:</strong> 27
       `
