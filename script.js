@@ -111,7 +111,7 @@ const notices = {
       6th Period — Nagendra Sir - English<br>
       7th Period — Santosh Sir - Nepali<br><br>
 
-      <strong>Total Students of Class 8:</strong> 27
+      <strong>Total Students of Class 8:</strong> 28
       `
     ],
 
@@ -148,7 +148,7 @@ const notices = {
       ६औँ पिरियड — Nagendra Sir - English<br>
       ७औँ पिरियड — Santosh Sir - Nepali<br><br>
 
-      <strong>कक्षा ८ का जम्मा विद्यार्थी:</strong> 27
+      <strong>कक्षा ८ का जम्मा विद्यार्थी:</strong> 28
       `
     ],
 
